@@ -1,29 +1,31 @@
 
+import java.util.Iterator; 
+
 public class DoublyLinkedListTest {
 
 	public static void main(String[] args) {
 		
 		// Comment only the test functions you want to run
 		
-		// testPrintEmptyListForward();
-		// testPrintEmptyListBackward();
-		// testEmptyGet();
-		// testAddFirstAndGet();
-		// testAddFirstForwards();
-		// testAddFirstBackwards();
-		// testAddLastAndGet();
-		// testAddLastForwards();
-		// testAddLastBackwards();
-		// testIsEmpty();
-		// testGetLength();
-		// testRemoveFromEmptyList();
-		// testRemoveFromListWithOneElementNegative();
-		// testRemoveFromListWithOneElementPositive();
-		// testRemoveFromListWithTwoElementNegative();
-		// testRemoveFromListWithTwoElementPositive();
-		// testRemoveFromListWithThreeElementNegative();
-		// testRemoveFromListWithThreeElementPositive();
-		// testIterator();
+		 testPrintEmptyListForward();
+		 testPrintEmptyListBackward();
+		 testEmptyGet();
+		 testAddFirstAndGet();
+		 testAddFirstForwards();
+		 testAddFirstBackwards();
+		 testAddLastAndGet();
+		 testAddLastForwards();
+		 testAddLastBackwards();
+		 testIsEmpty();
+		 testGetLength();
+		 testRemoveFromEmptyList();
+		 testRemoveFromListWithOneElementNegative();
+		 testRemoveFromListWithOneElementPositive();
+		 testRemoveFromListWithTwoElementNegative();
+		 testRemoveFromListWithTwoElementPositive();
+		testRemoveFromListWithThreeElementNegative();
+		testRemoveFromListWithThreeElementPositive();
+		testIterator();
 		
 
 	}
@@ -266,17 +268,19 @@ public class DoublyLinkedListTest {
 
 
 	 public static void testIterator() {
-		
-		System.out.println("");
-		System.out.println("-------------- testIterator ------------:");
-		List<String> list = new DoublyLinkedList<String>();
-		list.addLast("Apple");
-		list.addLast("Cherry");
-		list.addLast("Banana");
+		System.out.println("\n-------------- testIterator ------------:");
 
-		//TODO	
-                // ADD code to obtain iterator object, then uses it to iterate through the list and print its data.
-		
+		DoublyLinkedList<String> list = new DoublyLinkedList<>();
+		list.addLast("Apple");
+		list.addLast("Banana");
+		list.addLast("Cherry");
+
+		Iterator<String> it = list.iterator();
+		System.out.print("Iterator output should be: Apple Banana Cherry\nActual: ");
+		while (it.hasNext()) {
+			System.out.print(it.next() + " ");
+		}
+		System.out.println();
 		System.out.println("-------------- testIterator  ------------:");
 	}
 
